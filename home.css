@@ -1,0 +1,205 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    background-color: rgb(214, 171, 115); 
+    justify-content: space-between;
+    border: solid;
+    height: 20px;
+   padding: 10px;
+}  
+nav,input{
+    height: 50px;
+    
+}
+.nav-links link{
+    display:flex;
+    gap: 20px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    cursor: pointer;
+    
+}
+.nav-links,::placeholder{
+    height: 30px;
+
+}
+.nav, input{
+    height: 20px;
+    border-radius: 8px;
+    border-color: rgb(39, 25, 25);
+    border: 1px solid rgb(171, 89, 89);
+}    
+
+
+.product{
+    padding: 6px;
+    border: 1px solid rgba(255, 207, 129, 0.565);
+    margin: 10px;
+    width: 250px;
+    text-align: center;
+    background-color: mistyrose;
+    display: inline-block;
+    border-radius: 10px;   
+}
+
+.product img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product,button{
+    background-color: rgb(234, 188, 136);
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+.categories{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+
+}
+.products{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px; 
+    justify-content: center;
+}
+.Container{
+    width: 200px;
+    padding: 25px;
+    border: 1px solid rgba(255, 207, 129, 0.565);
+    text-align: center;
+      background: rgb(226, 179, 108);
+      margin: 30px;
+}
+.Container img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+button{
+    margin-top: 10px;
+    background-color: rgb(163, 127, 85);
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.product{
+
+}
+.product img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product,button{
+    background-color: rgb(234, 188, 136);
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+.categories{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+
+}
+.products{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px; 
+    justify-content: center;
+}
+.Container{
+    width: 200px;
+    padding: 25px;
+    border: 1px solid rgba(255, 207, 129, 0.565);
+    text-align: center;
+     background: rgb(226, 179, 108);
+     margin: 30px;
+}
+.Container img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+button{
+    margin-top: 10px;
+    background-color: rgb(163, 127, 85);
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.product{
+    
+}
+.product img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    
+}
+
+.product,button{
+    background-color: rgb(234, 188, 136);
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+.categories{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+
+}
+.products{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px; 
+    justify-content: center;
+}
+.Container{
+    width: 200px;
+    padding: 25px;
+    border: 1px solid rgba(255, 207, 129, 0.565);
+    text-align: center;
+     background: rgb(226, 179, 108);
+     margin: 30px;
+}
+.Container img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+button{
+    margin-top: 10px;
+    background-color: rgb(163, 127, 85);
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}

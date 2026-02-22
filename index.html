@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header>
+            
+            <nav>
+            <div class="logo">CARTIFY</div>
+                    <input type="text" placeholder="Search...">
+                    <div class="nav-link"></div>
+                        <a href="about.html">About</a>
+                        <a href="form.html">Contact</a>
+                        <a href="login.html">log in</a>
+                        <a href="cart.html">cart</a>
+                    </div>
+                </div class="cart">🛒<div>
+             </nav>
+    </header><br>
+    <header>
+        <nav class="categories">
+            <a href="kitchen.html">kitchen</a>
+            <a href="beauty.html">beauty</a>
+            <a href="toys.html">toys</a>
+        </nav>
+
+            <div class="product">
+            <img src="https://m.media-amazon.com/images/I/51MdspkZa9L._SY355_.jpg" height="200px" width="200px">
+            <p>soft toys </p>
+            $500/-
+            <button onclick="addToCart('soft toys', 500, 'https://m.media-amazon.com/images/I/51MdspkZa9L._SY355_.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/61X5CFuDGAL._AC._SR360,460.jpg" height="200px" width="200px" sizes="10px">
+            <p>soft toys are safe for kids</p>
+            $500/-
+            <button onclick="addToCart('soft toys are safe for kids', 500, 'https://m.media-amazon.com/images/I/61X5CFuDGAL._AC._SR360,460.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+         <img src="https://images.meesho.com/images/products/395488794/hi4ei_512.avif?width=512" height="200px" width="200px" >
+            <p>stationary items</p>
+            $500/-
+            <button onclick="addToCart('stationary items', 500, 'https://images.meesho.com/images/products/395488794/hi4ei_512.avif?width=512')">Add to Cart</button>
+        </div>
+
+    <div class="product">
+    <img src="https://images-static.nykaa.com/media/catalog/product/2/8/28bc7cb8909106079465_0.jpg?tr=w-344,h-344,cm-pad_resize" height="200px" width="200px">
+      <p>Beauty products</p>
+      $780/-  
+      <button onclick="addToCart('Beauty products', 780, 'https://images-static.nykaa.com/media/catalog/product/2/8/28bc7cb8909106079465_0.jpg?tr=w-344,h-344,cm-pad_resize')">Add to Cart</button> 
+    </div>
+
+      <div class="product">    
+      <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRhK8pmeW5dg0NqrXd6R8FZgSXJsK3-Kco88C_AcBZJQuGXPTbhcihKDjbOGrP3mldgADoM8YrocOu3hE4OUumIVCbY59Xb__Xx1HCBZ3ws7S3DmMwS53Cw" height="150px" width="150px">
+        <p>camera</p>
+        $5000/-
+        <button onclick="addToCart('camera', 5000, 'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRhK8pmeW5dg0NqrXd6R8FZgSXJsK3-Kco88C_AcBZJQuGXPTbhcihKDjbOGrP3mldgADoM8YrocOu3hE4OUumIVCbY59Xb__Xx1HCBZ3ws7S3DmMwS53Cw')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://m.media-amazon.com/images/I/81WoO8HOe6L.jpg" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $350/-
+        <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://shop.markus-freise.de/cdn/shop/files/SON05333.jpg?v=1717939510&width=990" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $350/-
+        <button onclick="addToCart('hand made wall frame', 350, 'https://m.media-amazon.com/images/I/81WoO8HOe6L.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://shop.markus-freise.de/cdn/shop/files/SON05333.jpg?v=1717939510&width=990" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $1000/-
+        <button onclick="addToCart('hand made wall frame', 1000, 'https://shop.markus-freise.de/cdn/shop/files/SON05333.jpg?v=1717939510&width=990')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTVh1oNdd6zfg74n5uZqjYpQDMW50SV8xFAgIxnTHykjqwSvAta7uuS_pINHTajO3udAOMzP9a7bujxhgu0Itw0xhTJ2yNMTwOgur3iyY5qgPhnEdEqTNy-&usqp=CAc" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $1000/-
+        <button onclick="addToCart('hand made wall frame', 1000, 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTVh1oNdd6zfg74n5uZqjYpQDMW50SV8xFAgIxnTHykjqwSvAta7uuS_pINHTajO3udAOMzP9a7bujxhgu0Itw0xhTJ2yNMTwOgur3iyY5qgPhnEdEqTNy-&usqp=CAc')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTxbyHER7x4tpPgvdqYPWYYmgZL4PHA0kBn91YHTtBD_Gmusy880rRN_ob_t9WIByxyyTLb4Ee9CDkbSrfeDxn8NTgW48AOzg" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $1000/-
+        <button onclick="addToCart('hand made wall frame', 1000, 'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTxbyHER7x4tpPgvdqYPWYYmgZL4PHA0kBn91YHTtBD_Gmusy880rRN_ob_t9WIByxyyTLb4Ee9CDkbSrfeDxn8NTgW48AOzg')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT_lHJvC02M9tjsnWYvAWRHmNEdg2FSnCicSlgBmNl0hwFTxUlnlLQihZy0eFbqhyL-0LvLf2tLfvnbftnhnVyRs02u1rVP2LaBO5ojSZJEevf0Ebkk8v3N0w" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $1000/-
+        <button onclick="addToCart('hand made wall frame', 1000, 'https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT_lHJvC02M9tjsnWYvAWRHmNEdg2FSnCicSlgBmNl0hwFTxUlnlLQihZy0eFbqhyL-0LvLf2tLfvnbftnhnVyRs02u1rVP2LaBO5ojSZJEevf0Ebkk8v3N0w')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+        <img src="https://www.ikea.com/ext/ingkadam/m/2c770ba7aa1dde61/original/PE965374.jpg?f=xxs" height="200px" width="200px" alt="hand made wall frame">
+        <p>hand made wall frame</p>
+        $1000/-
+        <button onclick="addToCart('hand made wall frame', 1000, 'https://www.ikea.com/ext/ingkadam/m/2c770ba7aa1dde61/original/PE965374.jpg?f=xxs')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://nestasia.in/cdn/shop/files/DSCF5955_b9bd19eb-20f5-4953-bb28-fc5735b3f5d8.jpg?v=1691064863&width=533" height="200px" width="200px" alt="hand made wall frame">
+            <p>home decor</p>
+            $1000/-
+            <button onclick="addToCart('home decor', 1000, 'https://nestasia.in/cdn/shop/files/DSCF5955_b9bd19eb-20f5-4953-bb28-fc5735b3f5d8.jpg?v=1691064863&width=533')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://nestasia.in/cdn/shop/products/NSA30new16.png?v=1643312877&width=533" height="200px" width="200px" alt="hand made wall frame">
+            <p>kitchen accessaries</p>
+            $1000/-
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/originals/0e/f5/07/0ef507aef9a02683fc0b9fdf8163ecc2.jpg" height="200px" width="200px" alt="hand made wall frame">
+            <p>skin care</p>
+            $1000/-
+            <button onclick="addToCart('skin care', 1000, 'https://i.pinimg.com/originals/0e/f5/07/0ef507aef9a02683fc0b9fdf8163ecc2.jpg')">Add to Cart</button>
+        </div>
+
+</div>
+<script src="script.js"></script>
+
+ </body>
+</html>
